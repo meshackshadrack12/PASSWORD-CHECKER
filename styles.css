@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/*------BODY SECTION------*/
+body{
+    height:100vh;
+    background: rgb(26, 26, 97);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*--------CONTAINER ---------*/
+.container{
+    width:400px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px 30px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0 ,0 ,0 ,0.2);
+}
+
+h2{
+    color:rgb(235, 235, 9);
+    margin-bottom:20px;
+}
+/*--------INPUT FIELD ---------*/
+.input-field{
+    position:relative;
+}
+
+.input-field ::placeholder{
+    color: orange;
+}
+
+
+.input-field input{
+    width:100%;
+    padding:12px 40px 14px 14px;
+    border-radius: 8px;
+    outline: none;
+    border: 2px solid rgba(252, 248, 248, 0.2);
+    background: rgba(255, 255, 255, 0.2);
+    color:rgb(240, 250, 242);
+    font-size:16px;
+}
+
+
+.toggle-btn{
+    position: absolute;
+    right: 34px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 16px;
+    color:rgb(6, 245, 233);
+    user-select:none;
+}
+/*--------STRENGTH METER ---------*/
+.strength-meter{
+    height: 7px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.strength-bar{
+    height: 100%;
+    font-size: 0;;
+    width: 0%;
+    /* background: rgb(255, 0, 0); */
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+}
+
+/*--------STRENGTH TEXT ---------*/
+#strengthText{
+    color:#06fc13;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+
+
+
+
+
+
+
+
